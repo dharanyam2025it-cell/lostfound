@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Edit Item</h2>
+
+<form method="post">
+
+Name<br>
+<input type="text" name="name" value="{{item[0]}}"><br><br>
+
+Description<br>
+<input type="text" name="description" value="{{item[1]}}"><br><br>
+
+Location<br>
+<input type="text" name="location" value="{{item[2]}}"><br><br>
+
+Contact<br>
+<input type="text" name="contact" value="{{item[3]}}"><br><br>
+
+<button type="submit">Update</button>
+
+</form>
+
+{% endblock %}

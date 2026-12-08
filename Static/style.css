@@ -1,0 +1,296 @@
+/* FORM CARD */
+
+.auth-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: 2rem auto;
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.form-group input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+.btn-submit {
+  background: #4facfe;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+}
+.btn-submit:hover {
+  background: #00f2fe;
+}
+.text-small {
+  font-size: 0.8rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* ITEMS SECTION */
+
+.items-section{
+width:90%;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+/* SEARCH BAR */
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.search-box input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.search-box button {
+  padding: 8px 15px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* TABLE DESIGN */
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+background:#2c3e50;
+color:white;
+padding:10px;
+}
+
+td{
+padding:10px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+tr:hover{
+background:#f5f5f5;
+}
+
+/* LOST / FOUND TAG */
+
+.type{
+padding:5px 10px;
+border-radius:5px;
+color:white;
+}
+
+.type.Lost{
+background:#e74c3c;
+}
+
+.type.Found{
+background:#2ecc71;
+}
+
+/* BUTTONS items page*/
+.edit{
+color:#f39c12;
+margin-bottom:10px;
+padding:5px 10px;
+border-radius:5px;
+text-decoration:none;
+}
+
+.delete{
+color:#e74c3c;
+margin:10px;
+padding:5px 10px;
+border-radius:5px;
+text-decoration:none;
+}
+.edit:hover {
+  background: #f1c40f;
+}
+.delete:hover {
+  background: #c0392b;
+}
+
+/*base page*/
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    .navbar {
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      color: white;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      
+    }
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1rem;
+  padding: 0.5rem;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+.menu a:hover {
+  background: #34495e;
+  text-decoration: none; /* this ensures no underline */
+}
+
+
+    .container {
+      background: white;
+      padding: 2rem;
+      margin: 2rem auto;
+      width: 80%;
+      max-width: 800px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    /*Report page*/
+.form-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+.btn-submit {
+  background: #4facfe;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn-submit:hover {
+  background: #00f2fe;
+}
+
+/*match message*/
+.match-row{
+background:#ffe6e6;
+border-left:5px solid red;
+}
+.match-alert{
+background:#ffcccc;
+padding:15px;
+border-radius:8px;
+margin-bottom:15px;
+font-weight:bold;
+color:#900;
+}
+
+.menu-icon{
+display:none;
+}
+@media (max-width:768px){
+
+.menu{
+display:none;
+flex-direction:column;
+background:rgb(85, 219, 246);
+position:absolute;
+top:60px;
+right:10px;
+width:200px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.menu.show{
+display:flex;
+}
+
+.menu-icon{
+display:block;
+font-size:26px;
+cursor:pointer;
+}
+
+}
+@media (max-width:768px){
+
+table{
+width:100%;
+table-layout:fixed;
+}
+
+th, td{
+font-size:13px;
+padding:6px;
+word-wrap:break-word;
+}
+
+/* image inside table */
+td img{
+max-width:60px;
+height:auto;
+}
+
+/* buttons smaller */
+.edit, .delete{
+font-size:12px;
+padding:4px 6px;
+}
+
+}
+body{
+overflow-x:hidden;
+}
+@media (max-width:768px){
+
+.form-card{
+max-width:90%;
+margin:20px auto;
+padding:20px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+width:100%;
+box-sizing:border-box;
+}
+
+}

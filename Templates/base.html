@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lost & Found Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <h1>🔍 Public Lost & Found Portal</h1>
+<div class="menu-icon" onclick="toggleMenu()">
+☰
+</div>
+    <div class="menu" id="menu">
+    <a href="/">Home</a>
+    {% if session.get("user") %}
+        <a href="/report">Report Item</a>
+        <a href="/items">View Items</a>
+        <a href="/logout">Logout</a>
+    {% else %}
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+    {% endif %}
+</div>
+</div>
+
+<div class="container">
+
+<h2>Welcome to Lost & Found Portal</h2>
+
+<p>Report lost or found items easily and help people recover their belongings.</p>
+
+{% block content %}
+{% endblock %}
+
+</div>
+
+</body>
+
+<script>
+function toggleMenu(){
+document.getElementById("menu").classList.toggle("show");
+}
+</script>
+</html>

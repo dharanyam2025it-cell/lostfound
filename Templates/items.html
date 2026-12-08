@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="items-section">
+
+<h2>📋 Lost & Found Items</h2>
+
+<div class="search-box">
+  <input type="text" name="search" placeholder="Search item...">
+  <button type="submit"><i class="fa fa-search"></i> Search</button>
+</div>
+{% if alert %}
+<script>
+alert("⚠ Possible Lost & Found Match Detected!");
+</script>
+{% endif %}
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Description</th>
+<th>Location</th>
+<th>Contact</th>
+<th>Type</th>
+<th>Image</th>
+<th>Action</th>
+</tr>
+
+{% for item in items %}
+
+<tr class="{% if item[6] %}match-row{% endif %}">
+
+<td>{{item[0]}}</td>
+<td>{{item[1]}}</td>
+<td>{{item[2]}}</td>
+<td>{{item[3]}}</td>
+<td>{{item[4]}}</td>
+
+<td>
+{% if item[5] %}
+    <img src="{{ url_for('uploaded_file', filename=item[5]) }}" width="70">
+{% else %}
+    <p>No image</p>
+{% endif %}
+</td>
+
+<td>
+<a href="/edit/{{loop.index0}}" class="edit">Edit</a>
+<a href="/delete/{{loop.index0}}" class="delete">Delete</a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+
+</table>
+
+</div>
+
+
+{% endblock %}
